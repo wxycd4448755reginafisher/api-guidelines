@@ -22,8 +22,6 @@ manager for example. Conversely a service principle won’t have a manager
 assigned but may have an associated application identifier and a
 description.
 
-Additional requirement for the API model is to be flexible and
-accommodate future needs like a device may become the owner of a group.
 
 ## Problem
 
@@ -31,6 +29,8 @@ How to model group owners to allow a heterogeneous collection of users
 and principles so that API design can reflect common and relevant
 properties for each subset of owners and accommodate new owner types in
 future?
+
+A more general problem is how to model a collection of heterogeneous elements that have a set of common properties and behaviors, and some unique properties for each variant. Furthermore, it should be straightforward to add new variants to the API as needed in the future. 
 
 ## Solution
 --------
